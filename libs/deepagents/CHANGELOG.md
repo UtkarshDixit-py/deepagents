@@ -9,6 +9,11 @@
 
 * **sdk:** keep `image_url` `detail` when offloading binary content ([#8214](https://github.com/langchain-ai/deepagents/issues/8214)) ([6979de8](https://github.com/langchain-ai/deepagents/commit/6979de8b0a7b4d1156d04ed132173140dbc90b16))
 
+### Dependencies
+
+- `langchain-core`: `>=1.9.1,<2.0.0` → `>=1.9.2,<2.0.0`
+- `langsmith`: `>=0.16.8` → `>=0.16.9`
+
 ## [0.7.46](https://github.com/langchain-ai/deepagents/compare/deepagents==0.7.45...deepagents==0.7.46) (2026-12-07)
 
 ### Bug Fixes
