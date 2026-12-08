@@ -1402,11 +1402,10 @@ class FilesystemBackend(BackendProtocol):
                     continue
                 if not is_file:
                     continue
-                if self.virtual_mode:
-                    try:
-                        matched_path.resolve().relative_to(self.cwd)
-                    except (OSError, RuntimeError, ValueError):
-                        continue
+                # Containment in virtual mode is enforced once, by
+                # `_to_virtual_path` below: it resolves the target and skips
+                # escapes, so resolving here as well would duplicate the
+                # `resolve()` work for every match.
                 abs_path = str(matched_path)
                 if not self.virtual_mode:
                     try:
